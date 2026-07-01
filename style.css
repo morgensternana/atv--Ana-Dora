@@ -1,5 +1,5 @@
 *{ 
-    background-color: rgb(255, 0, 85);
+    background-color: rgb(247, 166, 193);
 }
 
 h1 {
@@ -18,7 +18,12 @@ p{
 }
 
 paragrafos{
-    backgroud-color: brown;
+    backgroud-color: rgb(121, 32, 32);
     font-size: 20px;
     font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.bordas {
+    border: 2px solid rgb(247, 201, 77);
+    
 }
